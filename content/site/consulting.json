@@ -1,0 +1,137 @@
+{
+  "en": {
+    "title": "Consulting and research",
+    "blocks": [
+      {
+        "title": "Consulting",
+        "items": [
+          {
+            "title": "Stakeholder workshops",
+            "text": "I run the session, then turn the discussion into structured requirements, project documents and next steps.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "title": "KYC and risk assessments",
+            "text": "I have completed 10+, in support of regulatory compliance and business decisions.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "title": "Process and information gaps",
+            "text": "I find where processes and information break down, and turn business needs into practical improvements.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      },
+      {
+        "title": "Research",
+        "items": [
+          {
+            "title": "Cognitive decline in dementia",
+            "text": "A machine learning model for longitudinal time-series data.",
+            "link": "#dementia",
+            "link_label": "Read the case"
+          },
+          {
+            "title": "Sentiment analysis classifier",
+            "text": "An NLP classifier for social media data, developed in Python.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      }
+    ]
+  },
+  "az": {
+    "title": "Konsaltinq və tədqiqat",
+    "blocks": [
+      {
+        "title": "Konsaltinq",
+        "items": [
+          {
+            "title": "Maraqlı tərəflərlə işçi görüşlər",
+            "text": "Görüşü aparıram, sonra müzakirəni strukturlaşdırılmış tələblərə, layihə sənədlərinə və növbəti addımlara çevirirəm.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "title": "KYC və risk qiymətləndirməsi",
+            "text": "Tənzimləyici tələblərə uyğunluğu və biznes qərarlarını dəstəkləyən 10+ qiymətləndirmə aparmışam.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "title": "Proses və informasiya boşluqları",
+            "text": "Proseslərin və informasiyanın harada qırıldığını tapıram, biznes ehtiyaclarını praktik təkmilləşdirmələrə çevirirəm.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      },
+      {
+        "title": "Tədqiqat",
+        "items": [
+          {
+            "title": "Demensiyada koqnitiv zəifləmə",
+            "text": "Uzunmüddətli zaman sıraları üçün maşın öyrənməsi modeli.",
+            "link": "#dementia",
+            "link_label": "Layihəni oxuyun"
+          },
+          {
+            "title": "Sentiment təhlili klassifikatoru",
+            "text": "Sosial media məlumatları üçün Python-da hazırlanmış NLP klassifikatoru.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "title": "Консалтинг и исследования",
+    "blocks": [
+      {
+        "title": "Консалтинг",
+        "items": [
+          {
+            "title": "Рабочие сессии с заинтересованными сторонами",
+            "text": "Провожу встречу, а затем превращаю обсуждение в структурированные требования, проектные документы и следующие шаги.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "title": "KYC и оценка рисков",
+            "text": "10+ выполненных оценок в поддержку соответствия регуляторным требованиям и бизнес-решений.",
+            "link": "",
+            "link_label": ""
+          },
+          {
+            "title": "Пробелы в процессах и информации",
+            "text": "Нахожу, где процессы и информация дают сбой, и превращаю потребности бизнеса в практические улучшения.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      },
+      {
+        "title": "Исследования",
+        "items": [
+          {
+            "title": "Когнитивный спад при деменции",
+            "text": "Модель машинного обучения для лонгитюдных временных рядов.",
+            "link": "#dementia",
+            "link_label": "Читать о проекте"
+          },
+          {
+            "title": "Классификатор тональности",
+            "text": "NLP-классификатор для данных социальных сетей, написанный на Python.",
+            "link": "",
+            "link_label": ""
+          }
+        ]
+      }
+    ]
+  }
+}

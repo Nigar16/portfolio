@@ -1,0 +1,333 @@
+# Settings of the admin page. The names in {{ }} capitals are filled in when the site is published.
+backend:
+  name: github
+  repo: {{REPO}}
+  branch: {{BRANCH}}
+  auth_methods: [token]
+site_url: {{SITE_URL}}
+display_url: {{SITE_URL}}
+app_title: My website
+media_folder: public/uploads
+public_folder: /uploads
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      max_file_size: 15000000
+      transformations: { raster_image: { format: webp, quality: 82, width: 1600, height: 1600 } }
+slug: { encoding: ascii, clean_accents: true, maxlength: 70, lowercase: true }
+i18n:
+  structure: single_file
+  locales: [en, az, ru]
+  default_locale: en
+  fallback_placeholders: true
+  omit_default_locale_from_preview_path: true
+editor: { preview: false }
+
+collections:
+  - name: blog
+    label: Blog
+    label_singular: Post
+    icon: edit_note
+    description: Write a post in one language or in several. A post appears in each language that has a title and a text.
+    folder: content/blog
+    extension: json
+    format: json
+    create: true
+    i18n: { initial_locales: all }
+    slug: { template: '{{title}}', editable: [create], hint: 'The end of the web address. Use Latin letters and hyphens. It cannot be changed later.' }
+    preview_path: '{{BASE}}{{locale}}/blog/{{slug}}/'
+    summary: "{{title}} ({{published | ternary('on the site', 'draft')}})"
+    sortable_fields: { fields: [date, title], default: { field: date, direction: descending } }
+    fields:
+      - { name: published, label: Show on the site, widget: boolean, default: false, i18n: duplicate, required: false, hint: 'Off: a draft. On: the post appears about a minute after you save.' }
+      - { name: date, label: Date, widget: datetime, type: date, format: YYYY-MM-DD, default: '{{now}}', i18n: duplicate }
+      - { name: title, label: Title, widget: string, required: false, i18n: true }
+      - { name: summary, label: Short summary, widget: text, required: false, i18n: true, hint: One or two sentences for the list of posts and for search results. }
+      - { name: cover, label: Picture at the top, widget: image, required: false, i18n: duplicate }
+      - { name: cover_text, label: What the picture shows, widget: string, required: false, i18n: true, hint: For people who cannot see it. }
+      - { name: body, label: Text, widget: markdown, required: false, i18n: true }
+
+  - name: site
+    label: Website texts
+    icon: web
+    i18n: true
+    description: Every text on the home page. Leave a translation empty and the English text is shown.
+    files:
+      - name: front
+        label: Top of the page
+        icon: badge
+        file: content/site/front.json
+        i18n: true
+        fields:
+          - { name: name, label: Name, widget: string, required: [en], i18n: true }
+          - { name: role, label: What you are, widget: string, required: [en], i18n: true }
+          - { name: line, label: Main sentence, widget: text, required: [en], i18n: true }
+          - { name: proof1, label: 'Supporting line 1', widget: string, required: false, i18n: true }
+          - { name: proof2, label: 'Supporting line 2', widget: string, required: false, i18n: true }
+          - { name: search_title, label: Title in Google and in the browser tab, widget: string, required: [en], i18n: true }
+          - { name: search_text, label: Description in Google, widget: text, required: [en], i18n: true, hint: About 150 characters. }
+
+      - name: about
+        label: About
+        icon: person
+        file: content/site/about.json
+        i18n: true
+        fields:
+          - { name: title, label: Heading, widget: string, required: [en], i18n: true }
+          - { name: text1, label: First paragraph, widget: text, required: [en], i18n: true }
+          - { name: text2, label: Second paragraph, widget: text, required: false, i18n: true }
+          - { name: text3, label: Third paragraph, widget: text, required: false, i18n: true }
+
+      - name: journey
+        label: Career journey
+        icon: timeline
+        file: content/site/journey.json
+        i18n: true
+        fields:
+          - { name: title, label: Heading, widget: string, required: [en], i18n: true }
+          - { name: text, label: Text next to the heading, widget: text, required: false, i18n: true, hint: Check it when you add a job. It mentions how many industries there are. }
+          - name: jobs
+            label: Jobs, oldest first
+            label_singular: Job
+            widget: list
+            i18n: sync
+            min: 1
+            collapsed: auto
+            summary: '{{role}}, {{place}}'
+            fields:
+              - { name: date, label: Dates, widget: string, required: [en], i18n: true }
+              - { name: role, label: Role, widget: string, required: [en], i18n: true }
+              - { name: place, label: Company, widget: string, required: [en], i18n: true }
+              - { name: text, label: What you did, widget: text, required: [en], i18n: true }
+              - { name: came_in, label: What came in, widget: text, required: false, i18n: true }
+              - { name: delivered, label: What you delivered, widget: text, required: false, i18n: true }
+          - { name: in_label, label: 'Label: What came in', widget: string, required: [en], i18n: true }
+          - { name: out_label, label: 'Label: What I delivered', widget: string, required: [en], i18n: true }
+
+      - name: projects
+        label: Projects
+        icon: work
+        file: content/site/projects.json
+        i18n: true
+        fields:
+          - { name: title, label: Heading, widget: string, required: [en], i18n: true, hint: Check it when you add or remove a project. It says how many there are. }
+          - { name: text, label: Text next to the heading, widget: text, required: false, i18n: true }
+          - name: items
+            label: Projects
+            label_singular: Project
+            widget: list
+            i18n: sync
+            min: 1
+            collapsed: auto
+            summary: '{{title}}'
+            fields:
+              - { name: title, label: Project name, widget: string, required: [en], i18n: true }
+              - { name: subtitle, label: Company and year, widget: string, required: false, i18n: true }
+              - { name: problem, label: Problem, widget: text, required: [en], i18n: true }
+              - { name: role, label: My role, widget: text, required: [en], i18n: true }
+              - { name: approach, label: Approach, widget: text, required: [en], i18n: true }
+              - { name: number, label: Big number, widget: string, required: false, i18n: duplicate, hint: 'Optional, for example ~30%.' }
+              - { name: number_text, label: What the number means, widget: string, required: false, i18n: true }
+              - { name: result, label: Result, widget: text, required: [en], i18n: true }
+              - { name: drawing, label: Moving drawing, widget: select, required: false, i18n: duplicate, options: [{ label: User story cards, value: stories }, { label: Payment flow, value: wallet }, { label: Folder tree, value: tree }, { label: Time series, value: series }], hint: Leave empty for a project without a drawing. }
+              - { name: picture, label: Picture instead of the drawing, widget: image, required: false, i18n: duplicate, hint: Only pictures you are allowed to publish. }
+              - { name: picture_text, label: What the picture shows, widget: string, required: false, i18n: true }
+              - { name: short_name, label: Short name for links, widget: string, required: false, i18n: duplicate, pattern: ['^[a-z][a-z0-9-]*$', 'Small Latin letters, digits and hyphens only'], hint: 'Optional. With the short name dementia, the link #dementia leads here.' }
+          - { name: problem_label, label: 'Label: Problem', widget: string, required: [en], i18n: true }
+          - { name: role_label, label: 'Label: My role', widget: string, required: [en], i18n: true }
+          - { name: approach_label, label: 'Label: Approach', widget: string, required: [en], i18n: true }
+          - { name: result_label, label: 'Label: Result', widget: string, required: [en], i18n: true }
+
+      - name: expertise
+        label: Skills map
+        icon: hub
+        file: content/site/expertise.json
+        i18n: true
+        fields:
+          - { name: title, label: Heading, widget: string, required: [en], i18n: true }
+          - { name: text, label: Text next to the heading, widget: text, required: false, i18n: true }
+          - name: skills
+            label: Skills
+            label_singular: Skill
+            widget: list
+            i18n: sync
+            min: 1
+            collapsed: true
+            summary: '{{name}}'
+            fields:
+              - { name: name, label: Skill, widget: string, required: [en], i18n: true }
+              - { name: side, label: Column, widget: select, i18n: duplicate, default: left, options: [{ label: Left, value: left }, { label: Right, value: right }] }
+          - name: works
+            label: Work the skills were used in
+            label_singular: Piece of work
+            widget: list
+            i18n: sync
+            min: 1
+            collapsed: true
+            summary: '{{name}}'
+            fields:
+              - { name: name, label: Name, widget: string, required: [en], i18n: true }
+              - { name: skills, label: Skills used, widget: relation, collection: site, file: expertise, value_field: 'skills.*.name', display_fields: ['skills.*.name'], multiple: true, required: false, i18n: duplicate, dropdown_threshold: 0, hint: Save a new skill first. Then choose it here. }
+          - { name: also_title, label: Heading of the extra list, widget: string, required: false, i18n: true }
+          - { name: also_text, label: Extra tools and methods, widget: text, required: false, i18n: true }
+
+      - name: consulting
+        label: Consulting, research, teaching, products
+        icon: school
+        file: content/site/consulting.json
+        i18n: true
+        fields:
+          - { name: title, label: Heading, widget: string, required: [en], i18n: true }
+          - name: blocks
+            label: Blocks
+            label_singular: Block
+            hint: Add a block called Teaching or My own products and it appears on the page.
+            widget: list
+            i18n: sync
+            min: 1
+            collapsed: auto
+            summary: '{{title}}'
+            fields:
+              - { name: title, label: Name of the block, widget: string, required: [en], i18n: true }
+              - name: items
+                label: Items
+                label_singular: Item
+                widget: list
+                i18n: sync
+                collapsed: auto
+                summary: '{{title}}'
+                fields:
+                  - { name: title, label: Name, widget: string, required: [en], i18n: true }
+                  - { name: text, label: Text, widget: text, required: false, i18n: true }
+                  - { name: link, label: Link, widget: string, required: false, i18n: duplicate, hint: 'A web address, or a place on the page such as #projects.' }
+                  - { name: link_label, label: Words of the link, widget: string, required: false, i18n: true, hint: The link appears only when it has words. }
+
+      - name: education
+        label: Education, certificates, languages
+        icon: workspace_premium
+        file: content/site/education.json
+        i18n: true
+        fields:
+          - { name: title, label: Heading, widget: string, required: [en], i18n: true }
+          - name: items
+            label: Degrees and certificates
+            label_singular: Degree or certificate
+            widget: list
+            i18n: sync
+            collapsed: auto
+            summary: '{{title}}'
+            fields:
+              - { name: date, label: Years, widget: string, required: [en], i18n: true, hint: 'Or a word such as Certificate.' }
+              - { name: title, label: Name, widget: string, required: [en], i18n: true }
+              - { name: place, label: University or provider, widget: string, required: [en], i18n: true }
+              - { name: note, label: Grade, widget: string, required: false, i18n: true }
+              - { name: link, label: Link, widget: string, required: false, i18n: duplicate }
+              - { name: link_label, label: Words of the link, widget: string, required: false, i18n: true }
+          - { name: languages_title, label: Heading of the languages, widget: string, required: [en], i18n: true }
+          - name: languages
+            label: Languages you speak
+            label_singular: Language
+            widget: list
+            i18n: sync
+            collapsed: true
+            summary: '{{name}}'
+            fields:
+              - { name: name, label: Language, widget: string, i18n: duplicate }
+              - { name: level, label: Level, widget: string, required: [en], i18n: true }
+              - { name: code, label: Two-letter code, widget: string, required: false, i18n: duplicate, hint: 'For example de for German.' }
+
+      - name: contact
+        label: Contact and CV
+        icon: mail
+        file: content/site/contact.json
+        i18n: true
+        fields:
+          - { name: title, label: Heading, widget: string, required: [en], i18n: true }
+          - { name: text, label: Text, widget: text, required: [en], i18n: true }
+          - { name: email, label: Email, widget: string, i18n: duplicate, pattern: ['^\S+@\S+\.\S+$', 'This does not look like an email address'] }
+          - { name: linkedin, label: LinkedIn address, widget: string, required: false, i18n: duplicate }
+          - { name: cv, label: CV as a PDF, widget: file, accept: .pdf, required: false, i18n: duplicate, hint: Anyone can download it. Upload a version without your phone number and home address. }
+
+      - name: blog
+        label: Words on the blog pages
+        icon: article
+        file: content/site/blog.json
+        i18n: true
+        fields:
+          - { name: title, label: Name of the blog, widget: string, required: [en], i18n: true }
+          - { name: text, label: One sentence about the blog, widget: text, required: false, i18n: true }
+          - { name: latest, label: Latest posts, widget: string, required: [en], i18n: true }
+          - { name: all, label: All posts, widget: string, required: [en], i18n: true }
+          - { name: in_en, label: In English, widget: string, required: [en], i18n: true }
+          - { name: in_az, label: In Azerbaijani, widget: string, required: [en], i18n: true }
+          - { name: in_ru, label: In Russian, widget: string, required: [en], i18n: true }
+
+      - name: labels
+        label: Menu and buttons
+        icon: menu
+        file: content/site/labels.json
+        i18n: true
+        fields:
+          - { name: about, label: "About", widget: string, required: [en], i18n: true }
+          - { name: journey, label: "Journey", widget: string, required: [en], i18n: true }
+          - { name: projects, label: "Projects", widget: string, required: [en], i18n: true }
+          - { name: expertise, label: "Expertise", widget: string, required: [en], i18n: true }
+          - { name: consulting, label: "Consulting", widget: string, required: [en], i18n: true }
+          - { name: education, label: "Education", widget: string, required: [en], i18n: true }
+          - { name: contact, label: "Contact", widget: string, required: [en], i18n: true }
+          - { name: email_button, label: "Email me", widget: string, required: [en], i18n: true }
+          - { name: cv_button, label: "Download CV", widget: string, required: [en], i18n: true }
+          - { name: menu, label: "Menu", widget: string, required: [en], i18n: true }
+          - { name: close, label: "Close", widget: string, required: [en], i18n: true }
+          - { name: sections, label: "Name of the menu, read aloud", widget: string, required: [en], i18n: true }
+          - { name: language, label: "Name of the language switch, read aloud", widget: string, required: [en], i18n: true }
+          - { name: skip, label: "Skip link for keyboard users", widget: string, required: [en], i18n: true }
+          - { name: on_this_page, label: "On this page", widget: string, required: [en], i18n: true }
+          - { name: back_to_top, label: "Back to top", widget: string, required: [en], i18n: true }
+          - { name: copy, label: "Copy", widget: string, required: [en], i18n: true }
+          - { name: copied, label: "Copied", widget: string, required: [en], i18n: true }
+          - { name: copy_failed, label: "Failed", widget: string, required: [en], i18n: true }
+          - { name: copy_email, label: "Copy button, read aloud", widget: string, required: [en], i18n: true }
+          - { name: email_copied, label: "Message after copying, read aloud", widget: string, required: [en], i18n: true }
+          - { name: email_copy_failed, label: "Message when copying failed, read aloud", widget: string, required: [en], i18n: true }
+          - { name: map_empty, label: "Skills map: nothing selected", widget: string, required: [en], i18n: true }
+          - { name: map_used, label: "Skills map: used in", widget: string, required: [en], i18n: true }
+          - { name: map_skills, label: "Skills map: skills used", widget: string, required: [en], i18n: true }
+      - name: drawings
+        label: Words inside the drawings
+        icon: draw
+        file: content/site/drawings.json
+        i18n: true
+        fields:
+          - { name: start, label: "Main drawing, before scrolling", widget: string, required: [en], i18n: true }
+          - { name: end, label: "Main drawing, after scrolling", widget: string, required: [en], i18n: true }
+          - { name: listen, label: "Listen", widget: string, required: [en], i18n: true }
+          - { name: listen_note, label: "Stakeholder workshops (small text)", widget: string, required: [en], i18n: true }
+          - { name: model, label: "Model", widget: string, required: [en], i18n: true }
+          - { name: model_note, label: "BPMN and UML (small text)", widget: string, required: [en], i18n: true }
+          - { name: clear, label: "Clear?", widget: string, required: [en], i18n: true }
+          - { name: specify, label: "Specify", widget: string, required: [en], i18n: true }
+          - { name: specify_note, label: "User stories, criteria (small text)", widget: string, required: [en], i18n: true }
+          - { name: check, label: "Check", widget: string, required: [en], i18n: true }
+          - { name: check_note, label: "APIs and gaps (small text)", widget: string, required: [en], i18n: true }
+          - { name: no, label: "Not yet", widget: string, required: [en], i18n: true }
+          - { name: yes, label: "Yes", widget: string, required: [en], i18n: true }
+          - { name: before, label: "As-is", widget: string, required: [en], i18n: true }
+          - { name: after, label: "To-be", widget: string, required: [en], i18n: true }
+          - { name: raw, label: "Raw data", widget: string, required: [en], i18n: true }
+          - { name: modelled, label: "Modelled", widget: string, required: [en], i18n: true }
+          - { name: cash_in, label: "Cash-in", widget: string, required: [en], i18n: true }
+          - { name: wallet, label: "Wallet", widget: string, required: [en], i18n: true }
+          - { name: cash_out, label: "Cash-out", widget: string, required: [en], i18n: true }
+          - { name: commissions, label: "Commissions", widget: string, required: [en], i18n: true }
+          - { name: reporting, label: "Reporting", widget: string, required: [en], i18n: true }
+          - { name: time, label: "Time", widget: string, required: [en], i18n: true }
+          - { name: stable, label: "Stable", widget: string, required: [en], i18n: true }
+          - { name: declining, label: "Declining", widget: string, required: [en], i18n: true }
+          - { name: state, label: "Name of the before and after switch, read aloud", widget: string, required: [en], i18n: true }
+          - { name: alt_process, label: "Main drawing, described", widget: text, required: [en], i18n: true }
+          - { name: alt_stories, label: "User story cards, described", widget: string, required: [en], i18n: true }
+          - { name: alt_wallet, label: "Payment flow, described", widget: text, required: [en], i18n: true }
+          - { name: alt_tree, label: "Folder tree, described", widget: string, required: [en], i18n: true }
+          - { name: alt_series, label: "Time series, described", widget: text, required: [en], i18n: true }

@@ -1,0 +1,98 @@
+{
+  "en": {
+    "title": "Payments, consulting, healthcare",
+    "text": "Three industries since 2024. The inputs are never the same, so for each role I show what came in and what I delivered.",
+    "jobs": [
+      {
+        "date": "Sep to Dec 2024",
+        "role": "FinTech e-wallet project",
+        "place": "UAE, under NDA",
+        "text": "I analysed requirements for a multi-user digital payments platform and turned them into technical requirements.",
+        "came_in": "Business requirements for cash-in, cash-out, commissions and reporting",
+        "delivered": "BPMN and UML models, validated API integrations, technical requirements"
+      },
+      {
+        "date": "May 2025 to Feb 2026",
+        "role": "Business Analyst",
+        "place": "Galante Partners Consulting",
+        "text": "I ran stakeholder workshops, completed KYC and risk assessments, and redesigned the structure of the corporate SharePoint.",
+        "came_in": "Workshop discussions, business needs, gaps in how information was managed",
+        "delivered": "Structured requirements, 10+ KYC and risk assessments, a new information architecture"
+      },
+      {
+        "date": "Apr to Jul 2026",
+        "role": "Business Analyst / System Analyst",
+        "place": "Andersen Lab",
+        "text": "I translated healthcare requirements into specifications and kept stakeholders and the technical team aligned.",
+        "came_in": "Complex healthcare business requirements",
+        "delivered": "Functional and system specifications, 20+ user stories, 5+ BPMN and UML models"
+      }
+    ],
+    "in_label": "What came in",
+    "out_label": "What I delivered"
+  },
+  "az": {
+    "title": "Ödənişlər, konsaltinq, səhiyyə",
+    "text": "2024-cü ildən bəri üç sahə. Başlanğıc nöqtəsi hər dəfə fərqlidir, ona görə də hər rol üçün əlimdə nə olduğunu və nə təhvil verdiyimi göstərirəm.",
+    "jobs": [
+      {
+        "date": "Sentyabr – dekabr 2024",
+        "role": "FinTech elektron pulqabı layihəsi",
+        "place": "BƏƏ, NDA çərçivəsində",
+        "text": "Çoxistifadəçili rəqəmsal ödəniş platformasının tələblərini təhlil edib texniki tələblərə çevirdim.",
+        "came_in": "Mədaxil, məxaric, komissiya və hesabatlar üzrə biznes tələbləri",
+        "delivered": "BPMN və UML modelləri, yoxlanılmış API inteqrasiyaları, texniki tələblər"
+      },
+      {
+        "date": "May 2025 – fevral 2026",
+        "role": "Biznes analitik",
+        "place": "Galante Partners Consulting",
+        "text": "Maraqlı tərəflərlə işçi görüşlər keçirdim, KYC və risk qiymətləndirmələri apardım, korporativ SharePoint-in strukturunu yenidən qurdum.",
+        "came_in": "İşçi görüşlərdəki müzakirələr, biznes ehtiyacları, informasiya idarəçiliyindəki boşluqlar",
+        "delivered": "Strukturlaşdırılmış tələblər, 10+ KYC və risk qiymətləndirməsi, yeni informasiya arxitekturası"
+      },
+      {
+        "date": "Aprel – iyul 2026",
+        "role": "Biznes analitik / sistem analitiki",
+        "place": "Andersen Lab",
+        "text": "Səhiyyə sahəsinin tələblərini spesifikasiyalara çevirdim, maraqlı tərəflərlə texniki komanda arasında ortaq anlayışı qorudum.",
+        "came_in": "Səhiyyə sahəsinin mürəkkəb biznes tələbləri",
+        "delivered": "Funksional və sistem spesifikasiyaları, 20+ user story, 5+ BPMN və UML modeli"
+      }
+    ],
+    "in_label": "Əlimdə olan",
+    "out_label": "Təhvil verdiyim"
+  },
+  "ru": {
+    "title": "Платежи, консалтинг, здраво­охранение",
+    "text": "Три отрасли с 2024 года. Исходные данные каждый раз разные, поэтому для каждой роли показано, что было на входе и что на выходе.",
+    "jobs": [
+      {
+        "date": "Сентябрь – декабрь 2024",
+        "role": "FinTech-проект: электронный кошелёк",
+        "place": "ОАЭ, под NDA",
+        "text": "Анализ требований к многопользовательской цифровой платёжной платформе и перевод их в технические требования.",
+        "came_in": "Бизнес-требования к пополнению, выводу средств, комиссиям и отчётности",
+        "delivered": "Модели BPMN и UML, проверенные API-интеграции, технические требования"
+      },
+      {
+        "date": "Май 2025 – февраль 2026",
+        "role": "Бизнес-аналитик",
+        "place": "Galante Partners Consulting",
+        "text": "Рабочие сессии с заинтересованными сторонами, KYC и оценка рисков, новая структура корпоративного SharePoint.",
+        "came_in": "Обсуждения на рабочих сессиях, потребности бизнеса, пробелы в управлении информацией",
+        "delivered": "Структурированные требования, 10+ проверок KYC и оценок рисков, новая информационная архитектура"
+      },
+      {
+        "date": "Апрель – июль 2026",
+        "role": "Бизнес-аналитик / системный аналитик",
+        "place": "Andersen Lab",
+        "text": "Перевод требований здравоохранения в спецификации и единое понимание задач у заинтересованных сторон и технической команды.",
+        "came_in": "Сложные бизнес-требования из сферы здравоохранения",
+        "delivered": "Функциональные и системные спецификации, 20+ пользовательских историй, 5+ моделей BPMN и UML"
+      }
+    ],
+    "in_label": "На входе",
+    "out_label": "На выходе"
+  }
+}

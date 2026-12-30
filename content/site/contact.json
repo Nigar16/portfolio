@@ -1,0 +1,23 @@
+{
+  "en": {
+    "title": "Send me the complicated version.",
+    "text": "A role, a project or a research question: write to me, and we will start by making it clear.",
+    "email": "ahmdova.nigar@gmail.com",
+    "linkedin": "https://linkedin.com/in/nigarahmadovaa",
+    "cv": "/uploads/CV_Nigar_Ahmadova.pdf"
+  },
+  "az": {
+    "title": "Mənə ən mürəkkəb variantı göndərin.",
+    "text": "İş təklifi, layihə və ya tədqiqat sualı: yazın, işə onu aydınlaşdırmaqdan başlayaq.",
+    "email": "ahmdova.nigar@gmail.com",
+    "linkedin": "https://linkedin.com/in/nigarahmadovaa",
+    "cv": "/uploads/CV_Nigar_Ahmadova.pdf"
+  },
+  "ru": {
+    "title": "Присылайте самую сложную версию.",
+    "text": "Вакансия, проект или исследовательский вопрос: напишите мне, и начнём с того, что сделаем его ясным.",
+    "email": "ahmdova.nigar@gmail.com",
+    "linkedin": "https://linkedin.com/in/nigarahmadovaa",
+    "cv": "/uploads/CV_Nigar_Ahmadova.pdf"
+  }
+}

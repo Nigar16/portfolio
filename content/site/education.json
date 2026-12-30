@@ -1,0 +1,173 @@
+{
+  "en": {
+    "title": "Trained as a computer scientist",
+    "items": [
+      {
+        "date": "2023–2024",
+        "title": "MSc Advanced Computer Science",
+        "place": "University of Exeter",
+        "note": "Merit",
+        "link": "",
+        "link_label": ""
+      },
+      {
+        "date": "2019–2023",
+        "title": "BSc Computer Science",
+        "place": "French-Azerbaijani University (UFAZ)",
+        "note": "CGPA 98/100",
+        "link": "",
+        "link_label": ""
+      },
+      {
+        "date": "Certificate",
+        "title": "Business Analysis Fundamentals",
+        "place": "IIBA-endorsed course, Udemy",
+        "note": "",
+        "link": "https://www.udemy.com/certificate/UC-dbbd90e5-7154-4aea-a052-b8792aec382e/",
+        "link_label": "View certificate"
+      }
+    ],
+    "languages_title": "Languages",
+    "languages": [
+      {
+        "name": "Azərbaycanca",
+        "level": "Native",
+        "code": "az"
+      },
+      {
+        "name": "Türkçe",
+        "level": "Native",
+        "code": "tr"
+      },
+      {
+        "name": "English",
+        "level": "Fluent",
+        "code": "en"
+      },
+      {
+        "name": "Français",
+        "level": "Basic",
+        "code": "fr"
+      },
+      {
+        "name": "Русский",
+        "level": "Basic",
+        "code": "ru"
+      }
+    ]
+  },
+  "az": {
+    "title": "Təhsilim kompüter elmləri üzrədir",
+    "items": [
+      {
+        "date": "2023–2024",
+        "title": "MSc Advanced Computer Science",
+        "place": "Ekseter Universiteti",
+        "note": "Merit",
+        "link": "",
+        "link_label": ""
+      },
+      {
+        "date": "2019–2023",
+        "title": "BSc Computer Science",
+        "place": "Fransız-Azərbaycan Universiteti (UFAZ)",
+        "note": "CGPA 98/100",
+        "link": "",
+        "link_label": ""
+      },
+      {
+        "date": "Sertifikat",
+        "title": "Business Analysis Fundamentals",
+        "place": "IIBA tərəfindən təsdiqlənmiş kurs, Udemy",
+        "note": "",
+        "link": "https://www.udemy.com/certificate/UC-dbbd90e5-7154-4aea-a052-b8792aec382e/",
+        "link_label": "Sertifikata baxın"
+      }
+    ],
+    "languages_title": "Dillər",
+    "languages": [
+      {
+        "name": "Azərbaycanca",
+        "level": "Ana dili",
+        "code": "az"
+      },
+      {
+        "name": "Türkçe",
+        "level": "Ana dili",
+        "code": "tr"
+      },
+      {
+        "name": "English",
+        "level": "Sərbəst",
+        "code": "en"
+      },
+      {
+        "name": "Français",
+        "level": "Başlanğıc",
+        "code": "fr"
+      },
+      {
+        "name": "Русский",
+        "level": "Başlanğıc",
+        "code": "ru"
+      }
+    ]
+  },
+  "ru": {
+    "title": "Моё образование: компьютерные науки",
+    "items": [
+      {
+        "date": "2023–2024",
+        "title": "MSc Advanced Computer Science",
+        "place": "Эксетерский университет",
+        "note": "Merit",
+        "link": "",
+        "link_label": ""
+      },
+      {
+        "date": "2019–2023",
+        "title": "BSc Computer Science",
+        "place": "Французско-Азербайджанский университет (UFAZ)",
+        "note": "CGPA 98/100",
+        "link": "",
+        "link_label": ""
+      },
+      {
+        "date": "Сертификат",
+        "title": "Business Analysis Fundamentals",
+        "place": "Курс, одобренный IIBA, Udemy",
+        "note": "",
+        "link": "https://www.udemy.com/certificate/UC-dbbd90e5-7154-4aea-a052-b8792aec382e/",
+        "link_label": "Открыть сертификат"
+      }
+    ],
+    "languages_title": "Языки",
+    "languages": [
+      {
+        "name": "Azərbaycanca",
+        "level": "Родной",
+        "code": "az"
+      },
+      {
+        "name": "Türkçe",
+        "level": "Родной",
+        "code": "tr"
+      },
+      {
+        "name": "English",
+        "level": "Свободно",
+        "code": "en"
+      },
+      {
+        "name": "Français",
+        "level": "Базовый",
+        "code": "fr"
+      },
+      {
+        "name": "Русский",
+        "level": "Базовый",
+        "code": "ru"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "en": {
+    "name": "Nigar Ahmadova",
+    "role": "IT business and system analyst",
+    "line": "I turn complex requirements into specifications teams can build from.",
+    "proof1": "Healthcare, FinTech and consulting projects.",
+    "proof2": "MSc Advanced Computer Science, University of Exeter.",
+    "search_title": "Nigar Ahmadova, IT business and system analyst",
+    "search_text": "I turn complex requirements into specifications teams can build from. IT business and system analyst with healthcare, FinTech and consulting projects."
+  },
+  "az": {
+    "name": "Nigar Əhmədova",
+    "role": "IT biznes və sistem analitiki",
+    "line": "Mürəkkəb tələbləri komandaların işləyə biləcəyi aydın spesifikasiyalara çevirirəm.",
+    "proof1": "Səhiyyə, FinTech və konsaltinq layihələri.",
+    "proof2": "Advanced Computer Science üzrə magistr, Ekseter Universiteti.",
+    "search_title": "Nigar Əhmədova, IT biznes və sistem analitiki",
+    "search_text": "Mürəkkəb tələbləri komandaların işləyə biləcəyi aydın spesifikasiyalara çevirirəm. Səhiyyə, FinTech və konsaltinq layihələri üzrə IT biznes və sistem analitiki."
+  },
+  "ru": {
+    "name": "Нигяр Ахмедова",
+    "role": "Бизнес- и системный аналитик в IT",
+    "line": "Превращаю сложные требования в спецификации, по которым команда может работать.",
+    "proof1": "Проекты в здравоохранении, FinTech и консалтинге.",
+    "proof2": "Магистр Advanced Computer Science, Эксетерский университет.",
+    "search_title": "Нигяр Ахмедова, бизнес- и системный аналитик в IT",
+    "search_text": "Превращаю сложные требования в спецификации, по которым команда может работать. Бизнес- и системный аналитик: здравоохранение, FinTech, консалтинг."
+  }
+}

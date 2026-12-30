@@ -1,0 +1,200 @@
+{
+  "en": {
+    "title": "Four projects, from problem to result",
+    "text": "Each drawing shows the situation as it was and as it became. They are illustrations, not client material.",
+    "items": [
+      {
+        "title": "Healthcare requirements developers could build from",
+        "subtitle": "Andersen Lab, 2026",
+        "problem": "The healthcare requirements were complex, and clarifying them took up the team’s time.",
+        "role": "Business and system analyst, working between stakeholders and developers.",
+        "approach": "I introduced structured requirements documentation, modelled current and target processes in 5+ BPMN and UML diagrams, and wrote 20+ Jira user stories with detailed acceptance criteria.",
+        "number": "~30%",
+        "number_text": "less time spent clarifying requirements",
+        "result": "The backlog was in better shape, sprints were better prepared, and developers had less ambiguity to work around.",
+        "drawing": "stories",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "Mapping payments for a UAE e-wallet",
+        "subtitle": "FinTech, under NDA, 2024",
+        "problem": "A multi-user payments platform had to handle cash-in, cash-out, commissions and reporting. What the business expected and what the system did were not always the same.",
+        "role": "I analysed the requirements and translated them for the technical teams. The client stays unnamed because of the NDA.",
+        "approach": "I modelled the payment processes in BPMN and UML, and validated the REST API integrations in Swagger and Postman.",
+        "number": "",
+        "number_text": "",
+        "result": "More accurate technical requirements, models the technical teams could work with, and gaps between business and system behaviour brought into the open.",
+        "drawing": "wallet",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "A new structure for a corporate SharePoint",
+        "subtitle": "Galante Partners Consulting",
+        "problem": "There were gaps in how information was managed, from document governance to access.",
+        "role": "Business analyst. I identified the gaps and redesigned the information architecture.",
+        "approach": "I started from what the business needed, then turned those needs into a practical structure for documents and access.",
+        "number": "",
+        "number_text": "",
+        "result": "Better document governance, better access control and easier collaboration inside the company.",
+        "drawing": "tree",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "Detecting cognitive decline in dementia",
+        "subtitle": "Machine learning research",
+        "problem": "Cognitive decline unfolds over time, so the signal has to be found in longitudinal time-series data.",
+        "role": "I developed and evaluated the model.",
+        "approach": "I used latent representations, L-BFGS-B optimisation, ensemble learning and forward feature selection.",
+        "number": "",
+        "number_text": "",
+        "result": "A machine learning model, evaluated on longitudinal data. I’m glad to discuss the method and the findings.",
+        "drawing": "series",
+        "picture": "",
+        "picture_text": "",
+        "short_name": "dementia"
+      }
+    ],
+    "problem_label": "Problem",
+    "role_label": "My role",
+    "approach_label": "Approach",
+    "result_label": "Result"
+  },
+  "az": {
+    "title": "Dörd layihə: problemdən nəticəyə",
+    "text": "Hər rəsm vəziyyətin əvvəl necə olduğunu və sonra necə dəyişdiyini göstərir. Bunlar illüstrasiyadır, müştəri materialı deyil.",
+    "items": [
+      {
+        "title": "Developerlər üçün aydın yazılmış səhiyyə tələbləri",
+        "subtitle": "Andersen Lab, 2026",
+        "problem": "Səhiyyə tələbləri mürəkkəb idi və onların dəqiqləşdirilməsi komandanın vaxtını alırdı.",
+        "role": "Biznes və sistem analitiki: maraqlı tərəflərlə developerlər arasında əlaqə.",
+        "approach": "Tələblərin strukturlaşdırılmış sənədləşdirilməsini tətbiq etdim, mövcud və hədəf prosesləri 5+ BPMN və UML modelində təsvir etdim, Jira-da ətraflı qəbul meyarları olan 20+ user story yazdım.",
+        "number": "~30%",
+        "number_text": "tələblərin dəqiqləşdirilməsinə daha az vaxt",
+        "result": "Backlog daha keyfiyyətli, sprintlər daha hazırlıqlı oldu, developerlər daha az qeyri-müəyyənliklə üzləşdi.",
+        "drawing": "stories",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "BƏƏ-də elektron pulqabı üçün ödəniş prosesləri",
+        "subtitle": "FinTech, NDA çərçivəsində, 2024",
+        "problem": "Çoxistifadəçili ödəniş platforması mədaxil, məxaric, komissiya və hesabatları əhatə etməli idi. Biznesin gözlədiyi ilə sistemin davranışı hər zaman üst-üstə düşmürdü.",
+        "role": "Tələbləri təhlil edib texniki komandalar üçün texniki tələblərə çevirirdim. NDA səbəbindən müştərinin adını çəkmirəm.",
+        "approach": "Ödəniş proseslərini BPMN və UML-də modelləşdirdim, REST API inteqrasiyalarını Swagger və Postman ilə yoxladım.",
+        "number": "",
+        "number_text": "",
+        "result": "Daha dəqiq texniki tələblər, texniki komandaların istifadə edə bildiyi modellər və biznes gözləntiləri ilə sistem arasında üzə çıxarılmış fərqlər.",
+        "drawing": "wallet",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "Korporativ SharePoint üçün yeni struktur",
+        "subtitle": "Galante Partners Consulting",
+        "problem": "İnformasiyanın idarə olunmasında, sənədlərə nəzarətdən giriş hüquqlarına qədər, boşluqlar var idi.",
+        "role": "Biznes analitik kimi boşluqları müəyyən etdim və informasiya arxitekturasını yenidən qurdum.",
+        "approach": "İşə biznesin ehtiyaclarından başladım, sonra onları sənədlər və giriş hüquqları üçün praktik struktura çevirdim.",
+        "number": "",
+        "number_text": "",
+        "result": "Sənədlərin daha yaxşı idarə olunması, girişə daha yaxşı nəzarət və şirkət daxilində daha rahat əməkdaşlıq.",
+        "drawing": "tree",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "Demensiyada koqnitiv zəifləmənin aşkarlanması",
+        "subtitle": "Maşın öyrənməsi üzrə tədqiqat",
+        "problem": "Koqnitiv zəifləmə zamanla baş verir, ona görə də siqnalı uzunmüddətli zaman sıralarında tapmaq lazımdır.",
+        "role": "Modeli hazırladım və qiymətləndirdim.",
+        "approach": "Latent təsvirlərdən, L-BFGS-B optimallaşdırmasından, ansambl öyrənməsindən və irəliyə doğru əlamət seçimindən istifadə etdim.",
+        "number": "",
+        "number_text": "",
+        "result": "Uzunmüddətli məlumatlar üzərində qiymətləndirilmiş maşın öyrənməsi modeli. Metod və nəticələr barədə məmnuniyyətlə danışaram.",
+        "drawing": "series",
+        "picture": "",
+        "picture_text": "",
+        "short_name": "dementia"
+      }
+    ],
+    "problem_label": "Problem",
+    "role_label": "Rolum",
+    "approach_label": "Yanaşma",
+    "result_label": "Nəticə"
+  },
+  "ru": {
+    "title": "Четыре проекта: от проблемы к результату",
+    "text": "Каждый рисунок показывает, как было и как стало. Это иллюстрации, а не материалы клиентов.",
+    "items": [
+      {
+        "title": "Требования для здравоохранения, понятные разработчикам",
+        "subtitle": "Andersen Lab, 2026",
+        "problem": "Требования были сложными, и их уточнение отнимало у команды время.",
+        "role": "Бизнес- и системный аналитик, связующее звено между заинтересованными сторонами и разработчиками.",
+        "approach": "Структурированная документация требований, 5+ моделей BPMN и UML для текущих и целевых процессов, 20+ пользовательских историй в Jira с подробными критериями приёмки.",
+        "number": "~30%",
+        "number_text": "меньше времени на уточнение требований",
+        "result": "Бэклог стал качественнее, спринты лучше подготовлены, а у разработчиков осталось меньше неоднозначностей.",
+        "drawing": "stories",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "Платёжные процессы электронного кошелька в ОАЭ",
+        "subtitle": "FinTech, под NDA, 2024",
+        "problem": "Многопользовательская платёжная платформа охватывала пополнение, вывод средств, комиссии и отчётность. Ожидания бизнеса и поведение системы совпадали не всегда.",
+        "role": "Анализ бизнес-требований и перевод их в технические. Название клиента не раскрываю из-за NDA.",
+        "approach": "Модели платёжных процессов в BPMN и UML, проверка интеграций REST API в Swagger и Postman.",
+        "number": "",
+        "number_text": "",
+        "result": "Более точные технические требования, рабочие модели для технических команд и выявленные расхождения между ожиданиями бизнеса и поведением системы.",
+        "drawing": "wallet",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "Новая структура корпоративного SharePoint",
+        "subtitle": "Galante Partners Consulting",
+        "problem": "В управлении информацией были пробелы: от порядка работы с документами до прав доступа.",
+        "role": "Бизнес-аналитик: поиск пробелов и новая информационная архитектура.",
+        "approach": "Сначала потребности бизнеса, затем практичная структура для документов и прав доступа.",
+        "number": "",
+        "number_text": "",
+        "result": "Больше порядка в документах, лучше контроль доступа, проще совместная работа внутри компании.",
+        "drawing": "tree",
+        "picture": "",
+        "picture_text": "",
+        "short_name": ""
+      },
+      {
+        "title": "Выявление когнитивного спада при деменции",
+        "subtitle": "Исследование в области машинного обучения",
+        "problem": "Когнитивный спад развивается со временем, поэтому сигнал приходится искать в лонгитюдных временных рядах.",
+        "role": "Разработка и оценка модели.",
+        "approach": "Латентные представления, оптимизация L-BFGS-B, ансамблевое обучение и прямой отбор признаков.",
+        "number": "",
+        "number_text": "",
+        "result": "Модель машинного обучения, оценённая на лонгитюдных данных. С удовольствием расскажу о методе и результатах.",
+        "drawing": "series",
+        "picture": "",
+        "picture_text": "",
+        "short_name": "dementia"
+      }
+    ],
+    "problem_label": "Проблема",
+    "role_label": "Моя роль",
+    "approach_label": "Подход",
+    "result_label": "Результат"
+  }
+}

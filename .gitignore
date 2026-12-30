@@ -1,0 +1,6 @@
+dist/
+node_modules/
+
+# Never publish documents with private details, such as the original CV
+*.docx
+*.doc

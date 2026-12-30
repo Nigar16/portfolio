@@ -1,0 +1,29 @@
+{
+  "en": {
+    "title": "Blog",
+    "text": "",
+    "latest": "Latest posts",
+    "all": "All posts",
+    "in_en": "In English",
+    "in_az": "In Azerbaijani",
+    "in_ru": "In Russian"
+  },
+  "az": {
+    "title": "Bloq",
+    "text": "",
+    "latest": "Son yazılar",
+    "all": "Bütün yazılar",
+    "in_en": "İngilis dilində",
+    "in_az": "Azərbaycan dilində",
+    "in_ru": "Rus dilində"
+  },
+  "ru": {
+    "title": "Блог",
+    "text": "",
+    "latest": "Последние записи",
+    "all": "Все записи",
+    "in_en": "На английском",
+    "in_az": "На азербайджанском",
+    "in_ru": "На русском"
+  }
+}

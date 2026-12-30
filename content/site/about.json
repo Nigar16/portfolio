@@ -1,0 +1,20 @@
+{
+  "en": {
+    "title": "I studied the code. Now I work on the questions that come before it.",
+    "text1": "I started in computer science: a bachelor’s degree at the French-Azerbaijani University (UFAZ), then a master’s at the University of Exeter. My research was in machine learning, including a model that detects cognitive decline in dementia.",
+    "text2": "Since 2024 I have worked where software begins, finding out what people need. First on a digital payments platform in the UAE, then in consulting, then on healthcare requirements at Andersen Lab.",
+    "text3": "The subjects change. The work stays the same: I listen, model the process, write the requirements down and close the gaps with the team during delivery. I have a working knowledge of SQL, Python and REST APIs, so I can talk to developers in their own terms."
+  },
+  "az": {
+    "title": "Əvvəlcə kodu öyrəndim. İndi koddan əvvəl gələn suallarla işləyirəm.",
+    "text1": "Yolum kompüter elmlərindən başladı: əvvəlcə Fransız-Azərbaycan Universitetində (UFAZ) bakalavr, sonra Ekseter Universitetində magistr təhsili. Tədqiqatlarım maşın öyrənməsi ilə bağlı idi. Onlardan biri demensiyada koqnitiv zəifləməni aşkarlayan modeldir.",
+    "text2": "2024-cü ildən proqram məhsulunun başladığı yerdə işləyirəm: insanlara nə lazım olduğunu öyrənirəm. Əvvəlcə BƏƏ-də rəqəmsal ödəniş platforması, sonra konsaltinq, daha sonra Andersen Lab-da səhiyyə sahəsinin tələbləri.",
+    "text3": "Mövzular dəyişir, işin mahiyyəti isə eyni qalır: dinləyirəm, prosesi modelləşdirirəm, tələbləri yazıya alıram və boşluqları komanda ilə birlikdə aradan qaldırıram. SQL, Python və REST API üzrə praktik biliklərim var, ona görə də developerlərlə onların dilində danışıram."
+  },
+  "ru": {
+    "title": "Сначала был код. Теперь вопросы, которые идут до него.",
+    "text1": "Мой путь начался с компьютерных наук: бакалавриат во Французско-Азербайджанском университете (UFAZ), затем магистратура в Эксетерском университете. Мои исследования связаны с машинным обучением. Одно из них посвящено модели, которая выявляет когнитивный спад при деменции.",
+    "text2": "С 2024 года я работаю там, где программный продукт только начинается: выясняю, что нужно людям. Сначала цифровая платёжная платформа в ОАЭ, затем консалтинг, затем требования для здравоохранения в Andersen Lab.",
+    "text3": "Темы меняются, суть работы нет: я слушаю, моделирую процесс, записываю требования и вместе с командой закрываю пробелы по ходу разработки. SQL, Python и REST API знакомы мне на практике, поэтому с разработчиками мы говорим на одном языке."
+  }
+}

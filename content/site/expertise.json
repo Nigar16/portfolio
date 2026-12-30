@@ -1,0 +1,395 @@
+{
+  "en": {
+    "title": "Where I have used each skill",
+    "text": "Choose a skill to see the work behind it, or a project to see what it took.",
+    "skills": [
+      {
+        "name": "Stakeholder workshops",
+        "side": "left"
+      },
+      {
+        "name": "Requirements analysis",
+        "side": "left"
+      },
+      {
+        "name": "User stories and acceptance criteria",
+        "side": "left"
+      },
+      {
+        "name": "Jira",
+        "side": "left"
+      },
+      {
+        "name": "Gap analysis",
+        "side": "left"
+      },
+      {
+        "name": "As-is and to-be processes",
+        "side": "left"
+      },
+      {
+        "name": "KYC and risk assessment",
+        "side": "left"
+      },
+      {
+        "name": "Information architecture",
+        "side": "left"
+      },
+      {
+        "name": "BPMN",
+        "side": "right"
+      },
+      {
+        "name": "UML",
+        "side": "right"
+      },
+      {
+        "name": "System specifications",
+        "side": "right"
+      },
+      {
+        "name": "REST APIs",
+        "side": "right"
+      },
+      {
+        "name": "Swagger and Postman",
+        "side": "right"
+      },
+      {
+        "name": "SharePoint",
+        "side": "right"
+      },
+      {
+        "name": "Machine learning",
+        "side": "right"
+      },
+      {
+        "name": "Time-series analysis",
+        "side": "right"
+      },
+      {
+        "name": "Python",
+        "side": "right"
+      },
+      {
+        "name": "NLP",
+        "side": "right"
+      }
+    ],
+    "works": [
+      {
+        "name": "Healthcare requirements",
+        "skills": [
+          "Requirements analysis",
+          "User stories and acceptance criteria",
+          "Jira",
+          "Gap analysis",
+          "As-is and to-be processes",
+          "BPMN",
+          "UML",
+          "System specifications"
+        ]
+      },
+      {
+        "name": "E-wallet platform",
+        "skills": [
+          "Requirements analysis",
+          "Gap analysis",
+          "BPMN",
+          "UML",
+          "REST APIs",
+          "Swagger and Postman"
+        ]
+      },
+      {
+        "name": "Consulting and SharePoint",
+        "skills": [
+          "Stakeholder workshops",
+          "Requirements analysis",
+          "Gap analysis",
+          "KYC and risk assessment",
+          "Information architecture",
+          "SharePoint"
+        ]
+      },
+      {
+        "name": "Dementia research",
+        "skills": [
+          "Machine learning",
+          "Time-series analysis"
+        ]
+      },
+      {
+        "name": "Sentiment classifier",
+        "skills": [
+          "Python",
+          "NLP"
+        ]
+      }
+    ],
+    "also_title": "Also in my toolkit",
+    "also_text": "BRD and SRS documentation, SQL, JavaScript, PHP, JSON, Confluence, Scrum, Kanban, impact analysis, Figma, Miro, Lucidchart, Draw.io and Microsoft 365."
+  },
+  "az": {
+    "title": "Hər bacarığı harada tətbiq etmişəm",
+    "text": "Arxasındakı işi görmək üçün bacarığı, nələr tələb etdiyini görmək üçün layihəni seçin.",
+    "skills": [
+      {
+        "name": "Maraqlı tərəflərlə görüşlər",
+        "side": "left"
+      },
+      {
+        "name": "Tələblərin təhlili",
+        "side": "left"
+      },
+      {
+        "name": "User story və qəbul meyarları",
+        "side": "left"
+      },
+      {
+        "name": "Jira",
+        "side": "left"
+      },
+      {
+        "name": "Boşluqların təhlili",
+        "side": "left"
+      },
+      {
+        "name": "Mövcud və hədəf proseslər",
+        "side": "left"
+      },
+      {
+        "name": "KYC və risk qiymətləndirməsi",
+        "side": "left"
+      },
+      {
+        "name": "İnformasiya arxitekturası",
+        "side": "left"
+      },
+      {
+        "name": "BPMN",
+        "side": "right"
+      },
+      {
+        "name": "UML",
+        "side": "right"
+      },
+      {
+        "name": "Sistem spesifikasiyaları",
+        "side": "right"
+      },
+      {
+        "name": "REST API",
+        "side": "right"
+      },
+      {
+        "name": "Swagger və Postman",
+        "side": "right"
+      },
+      {
+        "name": "SharePoint",
+        "side": "right"
+      },
+      {
+        "name": "Maşın öyrənməsi",
+        "side": "right"
+      },
+      {
+        "name": "Zaman sıralarının təhlili",
+        "side": "right"
+      },
+      {
+        "name": "Python",
+        "side": "right"
+      },
+      {
+        "name": "NLP",
+        "side": "right"
+      }
+    ],
+    "works": [
+      {
+        "name": "Səhiyyə tələbləri",
+        "skills": [
+          "Requirements analysis",
+          "User stories and acceptance criteria",
+          "Jira",
+          "Gap analysis",
+          "As-is and to-be processes",
+          "BPMN",
+          "UML",
+          "System specifications"
+        ]
+      },
+      {
+        "name": "Elektron pulqabı",
+        "skills": [
+          "Requirements analysis",
+          "Gap analysis",
+          "BPMN",
+          "UML",
+          "REST APIs",
+          "Swagger and Postman"
+        ]
+      },
+      {
+        "name": "Konsaltinq və SharePoint",
+        "skills": [
+          "Stakeholder workshops",
+          "Requirements analysis",
+          "Gap analysis",
+          "KYC and risk assessment",
+          "Information architecture",
+          "SharePoint"
+        ]
+      },
+      {
+        "name": "Demensiya tədqiqatı",
+        "skills": [
+          "Machine learning",
+          "Time-series analysis"
+        ]
+      },
+      {
+        "name": "Sentiment klassifikatoru",
+        "skills": [
+          "Python",
+          "NLP"
+        ]
+      }
+    ],
+    "also_title": "Alətlərim sırasında həmçinin",
+    "also_text": "BRD və SRS sənədləri, SQL, JavaScript, PHP, JSON, Confluence, Scrum, Kanban, təsir təhlili, Figma, Miro, Lucidchart, Draw.io və Microsoft 365."
+  },
+  "ru": {
+    "title": "Где пригодился каждый навык",
+    "text": "Выберите навык, чтобы увидеть проекты за ним, или проект, чтобы увидеть, что для него понадобилось.",
+    "skills": [
+      {
+        "name": "Рабочие сессии",
+        "side": "left"
+      },
+      {
+        "name": "Анализ требований",
+        "side": "left"
+      },
+      {
+        "name": "Пользовательские истории и критерии приёмки",
+        "side": "left"
+      },
+      {
+        "name": "Jira",
+        "side": "left"
+      },
+      {
+        "name": "Анализ пробелов",
+        "side": "left"
+      },
+      {
+        "name": "Текущие и целевые процессы",
+        "side": "left"
+      },
+      {
+        "name": "KYC и оценка рисков",
+        "side": "left"
+      },
+      {
+        "name": "Информационная архитектура",
+        "side": "left"
+      },
+      {
+        "name": "BPMN",
+        "side": "right"
+      },
+      {
+        "name": "UML",
+        "side": "right"
+      },
+      {
+        "name": "Системные спецификации",
+        "side": "right"
+      },
+      {
+        "name": "REST API",
+        "side": "right"
+      },
+      {
+        "name": "Swagger и Postman",
+        "side": "right"
+      },
+      {
+        "name": "SharePoint",
+        "side": "right"
+      },
+      {
+        "name": "Машинное обучение",
+        "side": "right"
+      },
+      {
+        "name": "Анализ временных рядов",
+        "side": "right"
+      },
+      {
+        "name": "Python",
+        "side": "right"
+      },
+      {
+        "name": "NLP",
+        "side": "right"
+      }
+    ],
+    "works": [
+      {
+        "name": "Требования для здраво­охранения",
+        "skills": [
+          "Requirements analysis",
+          "User stories and acceptance criteria",
+          "Jira",
+          "Gap analysis",
+          "As-is and to-be processes",
+          "BPMN",
+          "UML",
+          "System specifications"
+        ]
+      },
+      {
+        "name": "Электронный кошелёк",
+        "skills": [
+          "Requirements analysis",
+          "Gap analysis",
+          "BPMN",
+          "UML",
+          "REST APIs",
+          "Swagger and Postman"
+        ]
+      },
+      {
+        "name": "Консалтинг и SharePoint",
+        "skills": [
+          "Stakeholder workshops",
+          "Requirements analysis",
+          "Gap analysis",
+          "KYC and risk assessment",
+          "Information architecture",
+          "SharePoint"
+        ]
+      },
+      {
+        "name": "Исследование деменции",
+        "skills": [
+          "Machine learning",
+          "Time-series analysis"
+        ]
+      },
+      {
+        "name": "Классификатор тональности",
+        "skills": [
+          "Python",
+          "NLP"
+        ]
+      }
+    ],
+    "also_title": "Ещё в моём арсенале",
+    "also_text": "Документы BRD и SRS, SQL, JavaScript, PHP, JSON, Confluence, Scrum, Kanban, анализ влияния изменений, Figma, Miro, Lucidchart, Draw.io и Microsoft 365."
+  }
+}
