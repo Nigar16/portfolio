@@ -31,7 +31,7 @@ export function build() {
   for (const p of posts) if (/^[0-9a-f]{12}$/.test(p.id)) { const nice = address(p[p.langs[0]].title); if (nice) { p.slug = taken.has(nice) ? `${nice}-${p.id.slice(0, 4)}` : nice; taken.add(p.slug); } }
 
   /* Address of the finished site, known when GitHub builds it; used for share previews */
-  const site = process.env.SITE_URL ? process.env.SITE_URL.replace(/\/*$/, '/') : '';
+  const site = process.env.SITE_URL ? process.env.SITE_URL.replace(/^http:(?=\/\/(?!localhost|127\.))/, 'https:').replace(/\/*$/, '/') : '';
   const pages = { 'index.html':home({ posts, site }) };
   if (posts.length) for (const lang of LANGS) { const base = (lang === 'en' ? '' : lang + '/') + 'blog/'; pages[base + 'index.html'] = blogIndex({ lang, posts, site }); for (const post of posts) {
     if (post.langs.includes(lang)) pages[`${base}${post.slug}/index.html`] = blogPost({ lang, post, posts, site });

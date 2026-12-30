@@ -4,15 +4,14 @@ A home page in English, Azerbaijani and Russian, a blog, and an admin page for e
 
 Everything in this folder becomes public. Keep the original CV and other private documents outside it.
 
-Website: <https://nigar16.github.io/portfolio/>
-Admin page: <https://nigar16.github.io/portfolio/admin/>
+Website: <https://nigar.org/>
+Admin page: <https://nigar.org/admin/>
 
-## Turn the website on (once)
+## How it is connected
 
-1. Open <https://github.com/Nigar16/portfolio/settings/pages>. Under "Source", choose **GitHub Actions**.
-2. Open <https://github.com/Nigar16/portfolio/actions/workflows/publish.yml>, press "Run workflow", then the green "Run workflow" button.
-3. When the run has a green tick, the website is online.
-4. Open <https://github.com/settings/emails> and check that "Keep my email addresses private" is on.
+- **Hosting:** GitHub Pages. The settings are at <https://github.com/Nigar16/portfolio/settings/pages>: source "GitHub Actions", custom domain `nigar.org`, "Enforce HTTPS" on.
+- **Domain:** `nigar.org` at Cloudflare. Two DNS records, `@` and `www`, both of type CNAME, point to `nigar16.github.io` with the proxy status "DNS only". The domain has to be renewed every year.
+- **Your email:** at <https://github.com/settings/emails>, keep "Keep my email addresses private" on.
 
 ## Get your key for the admin page (once a year)
 
@@ -21,7 +20,7 @@ The admin page opens with a key from GitHub, called an access token.
 1. Open [this prepared form](https://github.com/settings/personal-access-tokens/new?name=Website+editor&contents=write&expires_in=366).
 2. Under "Repository access", choose **Only select repositories**, then **portfolio**.
 3. Press "Generate token" and copy it. GitHub shows it only once.
-4. Open <https://nigar16.github.io/portfolio/admin/>, press "Sign In Using Access Token" and paste it.
+4. Open <https://nigar.org/admin/>, press "Sign In Using Access Token" and paste it.
 
 Treat the key like a password: never send it to anyone, and do not sign in on a shared computer. If you lose it, delete it at <https://github.com/settings/personal-access-tokens> and make a new one.
 
